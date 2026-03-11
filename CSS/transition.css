@@ -1,0 +1,20 @@
+.btn-click{
+    background-color: rgb(1, 1, 39);
+    width: 200px;
+    color: #ffffff;
+    padding: 15px;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.5s ease-in-out;
+    position: relative;
+    width: 800px;
+    top: 100px;
+    left: 100px;
+}
+.btn-click:hover{
+    background-color: darkred;
+    transform: scale(1.1);
+    
+
+}
